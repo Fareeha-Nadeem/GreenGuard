@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "81945026806",
+    "project_id": "greenguard-2025",
+    "storage_bucket": "greenguard-2025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:81945026806:android:ba4eab993b6b750d028cd7",
+        "android_client_info": {
+          "package_name": "com.greenguard.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "81945026806-7qppf7423t468o3babr821o4fifvr051.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.greenguard.app",
+            "certificate_hash": "e0b0f8c5e8d1bc973ffe00c16197190c81efb5d7"
+          }
+        },
+        {
+          "client_id": "81945026806-rf0kghrjjufms07hfi3a8ifj2oj5proa.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.greenguard.app",
+            "certificate_hash": "70d7ee02814fe3687cec1f3f7f4cd9e815ae1691"
+          }
+        },
+        {
+          "client_id": "81945026806-a0v4n102up1s3knafd9ftj2fhikpa2mi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-iqr-XZVsW929PNvKHEEv2Z3KMmU4VK4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "81945026806-a0v4n102up1s3knafd9ftj2fhikpa2mi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
